@@ -7,3 +7,5 @@ You need an small piece of programs, in specific, one, a bundle (XAMPP) that **o
 
 This software will allow you to run locally database server and web server to test our panel with your own hands.
 You can download XAMPP [by clicking here](https://www.apachefriends.org/es/index.html)
+
+![Configuration image example](https://i.imgur.com/CLp4uEQ.png)
