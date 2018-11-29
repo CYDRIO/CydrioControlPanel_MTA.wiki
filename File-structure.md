@@ -1,2 +1,2 @@
-![Image showing file structure](https://i.imgur.com/NEN0BDs.png)
+![Image showing file structure](https://i.imgur.com/dxgGI4N.png)
 Following image shows how is organized files of backend and frontend at this moment, when we continue developing will update this image to help contributors!
